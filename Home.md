@@ -8,6 +8,7 @@ WarpControl is a player / staff warp handling plugin for Bukkit based Minecraft 
 
 **Features:**
 * Teleport delay (can be changed in config.yml)
+* Group based set warp limits.
 * All commands and abilities are permission based
 
 
